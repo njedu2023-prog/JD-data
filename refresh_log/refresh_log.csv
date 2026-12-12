@@ -1591,3 +1591,4 @@ refresh_time,source,symbol,rows_raw,rows_clean,rows_fail,status,message
 2026-12-03T13:33:25Z,yfinance.^HSCE,HSCEI,1704,1703,0,success,hscei full refresh completed via yfinance ^HSCE
 2026-12-10T01:33:22Z,yfinance.^HSCE,HSCEI,1707,1706,0,success,hscei full refresh completed via yfinance ^HSCE
 2026-12-11T04:28:48Z,yfinance.^HSCE,HSCEI,1710,1709,0,success,hscei full refresh completed via yfinance ^HSCE
+2026-12-12T04:18:33Z,yfinance.^HSCE,HSCEI,1710,1709,0,success,hscei full refresh completed via yfinance ^HSCE

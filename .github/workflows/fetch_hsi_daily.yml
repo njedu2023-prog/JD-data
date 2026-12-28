@@ -2,8 +2,7 @@ name: fetch hsi_daily
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 19 * * *"
+  # Automatic runs paused 2026-12-28. Manual dispatch retained.
 
 concurrency:
   group: jd-data-fetch-hsi-daily

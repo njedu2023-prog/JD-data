@@ -2,8 +2,7 @@ name: fetch hktech_daily
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "40 19 * * *"
+  # Automatic runs paused 2026-12-28. Manual dispatch retained.
 
 concurrency:
   group: jd-data-fetch-hktech-daily

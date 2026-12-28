@@ -2,8 +2,7 @@ name: fetch hscei_daily
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "20 11 * * 1-5"   # Asia/Shanghai 19:20，港股收盘后
+  # Automatic runs paused 2026-12-28. Manual dispatch retained.
 
 permissions:
   contents: write

@@ -2,8 +2,7 @@ name: fetch meituan_daily
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "20 11 * * 1-5"
+  # Automatic runs paused 2026-12-28. Manual dispatch retained.
 
 permissions:
   contents: write
